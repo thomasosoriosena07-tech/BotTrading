@@ -4,16 +4,16 @@
 
 Protocolo fijado antes de empezar (DECISIONS.md D027): estrategia congelada, costes base, capital 10 000 por activo, velas diarias cerradas, sin cambios durante la prueba.
 
-- Datos hasta: **2026-12-08** (69 días simulados)
-- Próximo punto de control: 6 meses (preliminar) el 2027-03-31 (faltan 113 días)
+- Datos hasta: **2026-12-10** (71 días simulados)
+- Próximo punto de control: 6 meses (preliminar) el 2027-03-31 (faltan 111 días)
 
 ## Situación actual
 
 | Activo | Posición | Retorno estrategia | Retorno buy-and-hold | Drawdown estrategia | Drawdown buy-and-hold | Operaciones |
 |---|---|---:|---:|---:|---:|---:|
-| BTCUSDT | fuera | -2.93 % | -43.57 % | 6.05 % | 50.22 % | 2 |
-| ETHUSDT | fuera | -8.14 % | -46.95 % | 9.38 % | 51.24 % | 2 |
-| SOLUSDT | fuera | -10.74 % | -49.61 % | 13.16 % | 53.43 % | 2 |
+| BTCUSDT | fuera | -2.93 % | -44.06 % | 6.05 % | 50.22 % | 2 |
+| ETHUSDT | fuera | -8.14 % | -46.20 % | 9.38 % | 51.24 % | 2 |
+| SOLUSDT | fuera | -10.74 % | -51.05 % | 13.16 % | 53.43 % | 2 |
 
 Retornos netos de costes, con la posición abierta valorada a su liquidación. Con pocos días, las métricas anualizadas y el Sharpe no están disponibles o no son representativos.
 
